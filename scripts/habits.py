@@ -91,6 +91,12 @@ n = len(times)
 hours = Counter(t.hour for t in times)
 wdays = Counter(t.weekday() for t in times)  # Mon=0
 sizes = [c["additions"] + c["deletions"] for c in commits]
+added = sum(c["additions"] for c in commits)
+removed = sum(c["deletions"] for c in commits)
+
+
+def human(v):
+    return f"{v / 1e6:.1f}M" if v >= 1e6 else f"{v / 1e3:.0f}k" if v >= 1e3 else str(v)
 
 PERIODS = [
     ("Morning", "06–12", range(6, 12), "🌅"),
@@ -176,7 +182,7 @@ text {{ font-family: 'Segoe UI', Ubuntu, -apple-system, Sans-Serif; }}
 <rect x="0.5" y="0.5" rx="6" width="{W - 1}" height="{H - 1}" fill="{BG}"/>
 <text x="25" y="35" class="header">Coding Habits</text>
 <text x="25" y="62" class="persona">{PERSONA[0]} {PERSONA[1]}</text>
-<text x="25" y="77" class="small">{PERSONA[2]} · {n:,} commits in the last 12 months</text>
+<text x="25" y="77" class="small">{PERSONA[2]} · {n:,} commits · +{human(added)} / −{human(removed)} lines in the last 12 months</text>
 {''.join(period_rows)}
 <rect x="460" y="20" width="420" height="215" rx="6" fill="{CARD}"/>
 <text x="480" y="44" class="label">Commits by hour ({TZ.key})</text>

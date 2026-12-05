@@ -97,7 +97,6 @@
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
   <br/>
   <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" height="180" />
-  <img src="./metrics/lines.svg" alt="Lines of Code" height="180" />
 </div>
 
 ## 🦉 Coding Habits
@@ -110,10 +109,6 @@
 
 <div align="center">
   <img src="https://github-trophies.vercel.app/?username=mafonthecode&theme=onedark&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</div>
-
-<div align="center">
-  <img src="./metrics/achievements.svg" alt="Achievements" />
 </div>
 
 ## 📫 Connect With Me
