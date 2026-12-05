@@ -32,7 +32,7 @@
 
 <div align="center">
   <h4>Core Technologies</h4>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,django,fastapi,rust,go,php,laravel,js,ts,react,vue,nextjs,nuxtjs,tailwind&theme=dark" /><br>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,django,fastapi,rust,go,php,laravel,js,ts,react,nextjs,nuxtjs,tailwind&theme=dark" /><br>
   <h4>Infrastructure & Tools</h4>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,postgres,mongodb,redis,mysql,git,linux,nginx,vscode,idea&theme=dark" />
 </div>
@@ -47,7 +47,6 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
 ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -72,11 +71,15 @@
 
 </div>
 
+### 📈 Most Used Languages
+<div align="center">
+  <img src="./profile/top-langs.svg" alt="Most Used Languages" />
+</div>
+
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.hackclub.dev/api?username=mafonthecode&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.hackclub.dev/api/top-langs/?username=mafonthecode&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
+  <img src="./profile/stats.svg" alt="GitHub Stats" />
   <br/>
   <img src="https://streak-stats.demolab.com/?user=mafonthecode&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
