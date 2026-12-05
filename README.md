@@ -26,12 +26,11 @@
 
 ## 📝 Latest Medium Posts
 
-<!-- BLOG-POST-LIST:START -->
-<a href="https://medium.com/@maftun.hashimli/linear-regression-in-action-d3b274a54128">Linear Regression in Action</a> <sub>· Dec 7, 2025</sub><br/>
-<a href="https://medium.com/@maftun.hashimli/from-code-to-converged-state-high-performance-ansible-strategies-59bda74d1579">From code to converged state: High-performance ansible strategies</a> <sub>· Jul 14, 2025</sub><br/>
-<a href="https://medium.com/@maftun.hashimli/advanced-etl-pipeline-architecture-in-python-performance-profiling-and-optimization-6b4fddc25454">Advanced ETL Pipeline Architecture in Python: Performance Profiling and Optimization</a> <sub>· Apr 23, 2025</sub><br/>
-<a href="https://medium.com/@maftun.hashimli/understanding-the-different-types-of-machine-learning-systems-b6861cb91532">Understanding the Different Types of Machine Learning Systems</a> <sub>· Sep 1, 2024</sub><br/>
-<a href="https://medium.com/@maftun.hashimli/basic-principles-of-speech-processing-d97dca031d38">Basic principles of speech processing</a> <sub>· Sep 26, 2023</sub><br/>
+<!-- BLOG-POST-LIST:START --><a href="https://medium.com/@maftun.hashimli/linear-regression-in-action-d3b274a54128?source=rss-9a6c520ee50d------2">Linear Regression in Action</a> <sub>· Dec 7, 2025</sub><br/>
+<a href="https://medium.com/@maftun.hashimli/from-code-to-converged-state-high-performance-ansible-strategies-59bda74d1579?source=rss-9a6c520ee50d------2">From code to converged state: High-performance ansible strategies</a> <sub>· Jul 14, 2025</sub><br/>
+<a href="https://medium.com/@maftun.hashimli/advanced-etl-pipeline-architecture-in-python-performance-profiling-and-optimization-6b4fddc25454?source=rss-9a6c520ee50d------2">Advanced ETL Pipeline Architecture in Python: Performance Profiling and Optimization</a> <sub>· Apr 23, 2025</sub><br/>
+<a href="https://medium.com/@maftun.hashimli/understanding-the-different-types-of-machine-learning-systems-b6861cb91532?source=rss-9a6c520ee50d------2">Understanding the Different Types of Machine Learning Systems</a> <sub>· Sep 1, 2024</sub><br/>
+<a href="https://medium.com/@maftun.hashimli/basic-principles-of-speech-processing-d97dca031d38?source=rss-9a6c520ee50d------2">Basic principles of speech processing</a> <sub>· Sep 26, 2023</sub><br/>
 <!-- BLOG-POST-LIST:END -->
 
 <div align="center">
