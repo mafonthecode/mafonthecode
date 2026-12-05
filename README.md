@@ -24,6 +24,11 @@
 - 💡 Experienced in full-stack development
 - 🔭 Always learning and improving my skills
 
+## 📝 Latest Medium Posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
 </div>
@@ -84,10 +89,27 @@
   <img src="https://streak-stats.demolab.com/?user=mafonthecode&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
+<div align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
+  <br/>
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" height="180" />
+  <img src="./metrics/lines.svg" alt="Lines of Code" height="180" />
+</div>
+
+## 🦉 Coding Habits
+
+<div align="center">
+  <img src="./metrics/habits.svg" alt="Coding Habits" />
+</div>
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
   <img src="https://github-trophies.vercel.app/?username=mafonthecode&theme=onedark&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+</div>
+
+<div align="center">
+  <img src="./metrics/achievements.svg" alt="Achievements" />
 </div>
 
 ## 📫 Connect With Me
@@ -112,6 +134,17 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=mafonthecode&label=Profile%20views&color=0e75b6&style=plastic" alt="Profile Views" />
 
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mafonthecode/mafonthecode/output/pacman-contribution-graph-dark.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/mafonthecode/mafonthecode/output/pacman-contribution-graph.svg" width="94%" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="./metrics/isocalendar.svg" alt="Isometric Calendar" />
 </div>
 
 <div align="center">
