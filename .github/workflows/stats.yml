@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/stats.yml, scripts/top_langs.py]
+    paths: [.github/workflows/stats.yml, scripts/**]
 
 permissions:
   contents: write
@@ -34,6 +34,12 @@ jobs:
           HIDE: html,css,scss,mdx,tex
           COUNT: "8"
         run: python3 scripts/top_langs.py
+
+      - name: Generate isometric contribution calendar
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          OUT: profile/isocalendar.svg
+        run: python3 scripts/isocalendar.py
 
       - name: Commit cards
         run: |

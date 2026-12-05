@@ -46,17 +46,6 @@ jobs:
           plugin_achievements_threshold: B
           plugin_achievements_limit: 0
 
-      - name: Isometric calendar
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics/isocalendar.svg
-          token: ${{ secrets.STATS_TOKEN }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          base: ""
-          plugins_errors_fatal: yes
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-
       - name: Lines of code
         uses: lowlighter/metrics@latest
         with:

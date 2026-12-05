@@ -141,7 +141,7 @@
 </div>
 
 <div align="center">
-  <img src="./metrics/isocalendar.svg" alt="Isometric Calendar" />
+  <img src="./profile/isocalendar.svg" alt="Contribution Calendar" width="94%" />
 </div>
 
 
