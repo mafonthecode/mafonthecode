@@ -82,7 +82,10 @@
 </div>
 
 <div align="center">
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/mafonthecode/mafonthecode/output/github-contribution-grid-snake.svg" width="94%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mafonthecode/mafonthecode/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/mafonthecode/mafonthecode/output/github-contribution-grid-snake.svg" width="94%" />
+  </picture>
 </div>
 
 ## 🏆 GitHub Trophies
