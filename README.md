@@ -32,7 +32,7 @@
 
 <div align="center">
   <h4>Core Technologies</h4>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,django,fastapi,php,laravel,js,ts,react,vue,nextjs,nuxtjs,tailwind&theme=dark" /><br>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,django,fastapi,rust,go,php,laravel,js,ts,react,vue,nextjs,nuxtjs,tailwind&theme=dark" /><br>
   <h4>Infrastructure & Tools</h4>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,gcp,postgres,mongodb,redis,mysql,git,linux,nginx,vscode,idea&theme=dark" />
 </div>
@@ -75,19 +75,20 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=meftunh&theme=tokyo-night&hide_border=true" alt="Contribution Graph" width="94%"/>
+  <img src="https://github-readme-stats.hackclub.dev/api?username=mafonthecode&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.hackclub.dev/api/top-langs/?username=mafonthecode&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=mafonthecode&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=meftunh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats Including Private Contributions" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=meftunh&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/mafonthecode/mafonthecode/output/github-contribution-grid-snake.svg" width="94%" />
 </div>
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=meftunh&theme=onedark&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=mafonthecode&theme=onedark&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 </div>
 
 ## 📫 Connect With Me
@@ -110,9 +111,8 @@
 ## 📈 Profile Views
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=meftunh&label=Profile%20views&color=0e75b6&style=plastic" alt="Profile Views" />
-  <br/>
-  <img src="https://visitcount.itsvg.in/api?id=meftunh&icon=2&color=1" alt="Visit Count" />
+  <img src="https://komarev.com/ghpvc/?username=mafonthecode&label=Profile%20views&color=0e75b6&style=plastic" alt="Profile Views" />
+
 </div>
 
 <div align="center">
@@ -125,7 +125,7 @@
 </div>
 
 <div align="center">
-  <sub>Built with ❤️ by <a href="https://github.com/meftunh">Maftun Hashimli</a></sub>
+  <sub>Built with ❤️ by <a href="https://github.com/mafonthecode">Maftun Hashimli</a></sub>
 </div>
 
 </div>
