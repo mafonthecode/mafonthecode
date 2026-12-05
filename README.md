@@ -144,9 +144,6 @@
   <img src="./metrics/isocalendar.svg" alt="Isometric Calendar" />
 </div>
 
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" />
-</div>
 
 ---
 <div align="center">
