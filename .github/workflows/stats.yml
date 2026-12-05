@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/stats.yml]
+    paths: [.github/workflows/stats.yml, scripts/top_langs.py]
 
 permissions:
   contents: write
@@ -27,14 +27,13 @@ jobs:
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=html,css,scss,mdx,tex
-          path: profile/top-langs.svg
-          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
-          fail_on_error: true
+      - name: Generate top languages card (all repos, incl. private)
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          OUT: profile/top-langs.svg
+          HIDE: html,css,scss,mdx,tex
+          COUNT: "8"
+        run: python3 scripts/top_langs.py
 
       - name: Commit cards
         run: |
