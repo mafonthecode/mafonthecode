@@ -26,11 +26,12 @@
 
 ## 📝 Latest Medium Posts
 
-<!-- BLOG-POST-LIST:START -->- [Linear Regression in Action](https://medium.com/@maftun.hashimli/linear-regression-in-action-d3b274a54128?source=rss-9a6c520ee50d------2) <sub>· Dec 7, 2025</sub>
-- [From code to converged state: High-performance ansible strategies](https://medium.com/@maftun.hashimli/from-code-to-converged-state-high-performance-ansible-strategies-59bda74d1579?source=rss-9a6c520ee50d------2) <sub>· Jul 14, 2025</sub>
-- [Advanced ETL Pipeline Architecture in Python: Performance Profiling and Optimization](https://medium.com/@maftun.hashimli/advanced-etl-pipeline-architecture-in-python-performance-profiling-and-optimization-6b4fddc25454?source=rss-9a6c520ee50d------2) <sub>· Apr 23, 2025</sub>
-- [Understanding the Different Types of Machine Learning Systems](https://medium.com/@maftun.hashimli/understanding-the-different-types-of-machine-learning-systems-b6861cb91532?source=rss-9a6c520ee50d------2) <sub>· Sep 1, 2024</sub>
-- [Basic principles of speech processing](https://medium.com/@maftun.hashimli/basic-principles-of-speech-processing-d97dca031d38?source=rss-9a6c520ee50d------2) <sub>· Sep 26, 2023</sub>
+<!-- BLOG-POST-LIST:START -->
+<a href="https://medium.com/@maftun.hashimli/linear-regression-in-action-d3b274a54128">Linear Regression in Action</a> <sub>· Dec 7, 2025</sub><br/>
+<a href="https://medium.com/@maftun.hashimli/from-code-to-converged-state-high-performance-ansible-strategies-59bda74d1579">From code to converged state: High-performance ansible strategies</a> <sub>· Jul 14, 2025</sub><br/>
+<a href="https://medium.com/@maftun.hashimli/advanced-etl-pipeline-architecture-in-python-performance-profiling-and-optimization-6b4fddc25454">Advanced ETL Pipeline Architecture in Python: Performance Profiling and Optimization</a> <sub>· Apr 23, 2025</sub><br/>
+<a href="https://medium.com/@maftun.hashimli/understanding-the-different-types-of-machine-learning-systems-b6861cb91532">Understanding the Different Types of Machine Learning Systems</a> <sub>· Sep 1, 2024</sub><br/>
+<a href="https://medium.com/@maftun.hashimli/basic-principles-of-speech-processing-d97dca031d38">Basic principles of speech processing</a> <sub>· Sep 26, 2023</sub><br/>
 <!-- BLOG-POST-LIST:END -->
 
 <div align="center">
@@ -138,13 +139,6 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=mafonthecode&label=Profile%20views&color=0e75b6&style=plastic" alt="Profile Views" />
 
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mafonthecode/mafonthecode/output/pacman-contribution-graph-dark.svg" />
-    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/mafonthecode/mafonthecode/output/pacman-contribution-graph.svg" width="94%" />
-  </picture>
 </div>
 
 <div align="center">

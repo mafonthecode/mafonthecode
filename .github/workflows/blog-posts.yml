@@ -21,5 +21,6 @@ jobs:
         with:
           feed_list: "https://medium.com/feed/@maftun.hashimli"
           max_post_count: 5
-          template: "- [$title]($url) <sub>· $date</sub>$newline"
+          template: "<a href=\"$url\">$title</a> <sub>· $date</sub><br/>$newline"
+          remove_duplicates: true
           date_format: "mmm d, yyyy"
