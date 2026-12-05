@@ -41,6 +41,13 @@ jobs:
           OUT: profile/isocalendar.svg
         run: python3 scripts/isocalendar.py
 
+      - name: Generate coding habits card
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          OUT: profile/habits.svg
+          TZ_NAME: Europe/Berlin
+        run: python3 scripts/habits.py
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"

@@ -103,7 +103,7 @@
 ## 🦉 Coding Habits
 
 <div align="center">
-  <img src="./metrics/habits.svg" alt="Coding Habits" />
+  <img src="./profile/habits.svg" alt="Coding Habits" width="94%" />
 </div>
 
 ## 🏆 GitHub Trophies
