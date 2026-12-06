@@ -7,12 +7,6 @@
 </div>
 
 <div align="center">
-  <a href="https://app.daily.dev/meftun">
-    <img src="https://api.daily.dev/devcards/v2/0eZHkUA6b.png?type=wide&r=ktq" width="652" alt="Maftun Hashimli's Dev Card"/>
-  </a>
-</div>
-
-<div align="center">
   <h3>🚀 Software Engineer</h3>
   <p>Passionate about creating elegant problems to complex solutions</p>
 </div>
