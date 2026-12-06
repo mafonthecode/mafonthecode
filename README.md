@@ -6,11 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=435&lines=Hi+%F0%9F%91%8B+I'm+Maftun;Software+Engineer;Data+Science+Enthusiast;%E2%98%95" alt="Typing SVG" />
 </div>
 
-<div align="center">
-  <h3>🚀 Software Engineer</h3>
-  <p>Passionate about creating elegant problems to complex solutions</p>
-</div>
-
 ## 🎯 About Me
 
 
